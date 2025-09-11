@@ -325,3 +325,127 @@ body {
   opacity: 1;
   text-decoration: none;
 }
+
+
+/* ============================= */
+/* Responsive Design */
+/* ============================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 15px;
+    max-width: 500px;
+  }
+
+  .cards {
+    gap: 20px;
+  }
+
+  .how-it-works {
+    gap: 1rem;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 15px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .logo {
+    width: 90px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    max-width: 320px;
+  }
+
+  .cta {
+    padding: 40px 15px;
+  }
+
+  .cta-h2 {
+    font-size: 1.8rem;
+  }
+
+  .how-it-works {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .how-card {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .btn {
+    width: 90%;
+    padding: 12px 0;
+    font-size: 14px;
+  }
+
+  .footer {
+    padding: 30px 15px;
+  }
+
+  .footer img {
+    width: 60px;
+  }
+
+  .footer h3 {
+    font-size: 16px;
+  }
+
+  .footer p {
+    font-size: 14px;
+  }
+}
+
+/* Small Mobiles */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 22px;
+  }
+
+  .hero p {
+    font-size: 13px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .step-circle {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    bottom: 15px;
+    right: 15px;
+  }
+}
